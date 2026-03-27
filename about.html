@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" href="logo.png">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Harshil_Dev | Portfolio</title>
+<link rel="stylesheet" href="about.css">
+</head>
+<body>
+  <style>
+      
+</style>
+
+<!-- STARFIELD -->
+<canvas id="starfield"></canvas>
+
+
+<!-- BRAND -->
+<div class="brand">Harshil<span>_Dev</span></div>
+
+<!-- FLIP NAVBAR -->
+<nav class="flip-navbar">
+  <input type="radio" name="nav" id="nav1">
+  <input type="radio" name="nav" id="nav2" checked>
+  <input type="radio" name="nav" id="nav3">
+  <input type="radio" name="nav" id="nav4">
+  <input type="radio" name="nav" id="nav5">
+  <input type="radio" name="nav" id="nav6">
+
+  <label for="nav1" class="nav-btn" onclick="location.href='index.html'">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l10 9h-3v9h-5v-6h-4v6H5v-9H2z"/></svg>
+    <span>Home</span>
+  </label>
+
+  <label for="nav2" class="nav-btn" onclick="location.href='#'">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a5 5 0 100-10 5 5 0 000 10zm0 2c-4 0-8 2-8 5v3h16v-3c0-3-4-5-8-5z"/></svg>
+    <span>About</span>
+  </label>
+
+  <label for="nav3" class="nav-btn" onclick="location.href='skill.html'">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l9 4v6c0 5-4 9-9 10-5-1-9-5-9-10V6z"/></svg>
+    <span>Skills</span>
+  </label>
+
+  <label for="nav4" class="nav-btn" onclick="location.href='project.html'">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v4H4zm0 6h16v10H4z"/></svg>
+    <span>Projects</span>
+  </label>
+
+  <label for="nav5" class="nav-btn" onclick="location.href='education.html'">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l11 6 9-4.91V17h2V9z"/></svg>
+    <span>Education</span>
+  </label>
+
+  <label for="nav6" class="nav-btn" onclick="location.href='contact.html'">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 8V7l-3 2-2-1-2 1-2-1-2 1-2-1-2 1-3-2v1l11 6z"/></svg>
+    <span>Contact</span>
+  </label>
+
+  <div class="nav-card"></div>
+</nav>
+<section class="about">
+  <div class="about-card">
+      <div class="about-img">
+          <img src="1.png" alt="Harshil">
+      </div>
+
+      <div class="about-text">
+          <h2>About <span>Me</span></h2>
+          <p>
+              I'm <strong>Harshil</strong>, a college student passionate about web
+              development and modern technologies. I love creating clean,
+              responsive, and visually engaging websites.
+          </p>
+
+          <div class="info">
+              <div><strong>Name:</strong> Harshil</div>
+              <div><strong>Role:</strong> Web Developer</div>
+              <div><strong>Education:</strong> College Student</div>
+              <div><strong>Location:</strong> India</div>
+          </div>
+
+          <div class="stats">
+              <div class="stat">
+                  <h3>10+</h3>
+                  <p>Projects</p>
+              </div>
+              <div class="stat">
+                  <h3>2+</h3>
+                  <p>Years Learning</p>
+              </div>
+              <div class="stat">
+                  <h3>100%</h3>
+                  <p>Passion</p>
+              </div>
+          </div>
+
+          <a href="skill.html">
+            <button class="neon-button">My skill</button>
+          </a>
+          
+      </div>
+  </div>
+</section>
+<script src="about.js"></script>
+
+</body>
+</html>

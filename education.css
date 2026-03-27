@@ -1,0 +1,207 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+  }
+  
+  body{
+    background:black;
+    color:white;
+    overflow:hidden;
+    height:100vh;
+    width:100vw;
+  }
+  
+  /* ===== STARFIELD ===== */
+  canvas{
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+  
+  
+  /* ===== BRAND TEXT ===== */
+  .brand{
+    position:fixed;
+    top:20px;
+    width:100%;
+    text-align:center;
+    font-size:1.8rem;
+    font-weight:600;
+    letter-spacing:2px;
+    z-index:9999;
+  }
+  
+  .brand span{
+    color:var(--accent);
+  }
+  
+  /* ===== FLIP NAVBAR ===== */
+  .flip-navbar{
+    position:fixed;
+    top:70px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    width:calc(var(--card-width) * 6);
+    height:var(--card-height);
+    background:var(--bg);
+    border:1px solid var(--border);
+    border-radius:20px;
+    backdrop-filter:blur(14px);
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    perspective:1200px;
+    z-index:9999;
+  }
+  
+  .flip-navbar input{ display:none; }
+  
+  .nav-btn{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:4px;
+    cursor:pointer;
+    z-index:2;
+    color:var(--text-inactive);
+    transition:.3s;
+  }
+  
+  .nav-btn svg{
+    width:20px;
+    height:20px;
+    transition:.3s;
+  }
+  
+  .nav-btn span{
+    font-size:12px;
+  }
+  
+  .nav-btn:hover{
+    color:var(--text);
+  }
+  
+  .nav-btn:hover svg{
+    transform:translateY(-3px);
+  }
+  
+  #nav1:checked ~ label[for="nav1"],
+  #nav2:checked ~ label[for="nav2"],
+  #nav3:checked ~ label[for="nav3"],
+  #nav4:checked ~ label[for="nav4"],
+  #nav5:checked ~ label[for="nav5"],
+  #nav6:checked ~ label[for="nav6"]{
+    color:var(--text);
+    text-shadow:0 0 10px var(--accent);
+  }
+  
+  .nav-card{
+    position:absolute;
+    top:0;
+    left:0;
+    width:var(--card-width);
+    height:var(--card-height);
+    border-radius:18px;
+    background:linear-gradient(135deg,rgba(255,255,255,.25),rgba(255,255,255,.1));
+    border:1px solid rgba(255,255,255,.2);
+    transform-style:preserve-3d;
+    transition:transform .6s cubic-bezier(.76,0,.24,1);
+    z-index:1;
+  }
+  
+  #nav1:checked ~ .nav-card{ transform:translateX(0) rotateY(0); }
+  #nav2:checked ~ .nav-card{ transform:translateX(100%) rotateY(180deg); }
+  #nav3:checked ~ .nav-card{ transform:translateX(200%) rotateY(0); }
+  #nav4:checked ~ .nav-card{ transform:translateX(300%) rotateY(180deg); }
+  #nav5:checked ~ .nav-card{ transform:translateX(400%) rotateY(0); }
+  #nav6:checked ~ .nav-card{ transform:translateX(500%) rotateY(180deg); }
+  body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0a0a0a;
+    font-family:Arial, sans-serif;
+    color:#fff;
+  }
+  :root{
+    --card-width: 110px;
+    --card-height: 70px;
+    --bg: rgba(255,255,255,0.1);
+    --border: rgba(255,255,255,0.2);
+    --text: #fff;
+    --text-inactive: rgba(255,255,255,0.6);
+    --accent: #64ffda;
+  }
+  .footer{
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 22px;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 30px;
+
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.75);
+  z-index: 9999;
+
+  pointer-events: none; /* prevents overlap issues */
+}
+
+.footer span{
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.education-grid{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap; /* moves to next line if needed */
+}
+.education-box{
+    width:220px;
+    max-width:600px;
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:20px;
+    position:relative;
+    border:1px solid rgba(255,255,255,0.15);
+    transition:0.3s;
+    backdrop-filter:blur(15px);
+    cursor:pointer;
+}
+
+/* Hover */
+.education-box:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+
+/* Text styling */
+.education-box h3{
+    font-size:18px;
+    margin-bottom:5px;
+}
+
+.education-box p{
+    font-size:14px;
+    color:rgba(255,255,255,0.7);
+}
+
+.edu-year{
+    display:block;
+    margin-top:10px;
+    font-size:13px;
+    color:#00eaff;
+}
